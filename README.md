@@ -54,7 +54,7 @@ A full-stack web application designed to digitize barangay services, including d
 
 ## 📫 Connect With Me  
 
-- ✉️ Email: **cabralmarisher@example.com**  
+- ✉️ Email: **cabralmarisher@gmail.com**  
 - 🔗 LinkedIn: [linkedin.com/in/marisher-cabral](https://www.linkedin.com/in/marisher-cabral)  
 
 ---
