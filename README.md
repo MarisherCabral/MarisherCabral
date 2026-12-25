@@ -1,60 +1,122 @@
-# 👋 Hi, I’m Marisher  
+# 👋 Hi, I'm Marisher Cabral
 
-💻 IT Student | Web Development Enthusiast | Future Full-Stack Developer  
+💻 **Aspiring Full-Stack Web Developer** | Building meaningful digital experiences, one project at a time.
 
----
-
-## 🚀 Skills & Technologies  
-
-### 💻 Frontend  
-![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)  
-![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)  
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)  
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)  
-![Vue.js](https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vue.js&logoColor=4FC08D)  
-
-### ⚙️ Backend  
-![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)  
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)  
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)  
-
-### 📱 Mobile  
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)  
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)  
-
-### 🗄️ Databases  
-![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)  
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)  
+I'm passionate about developing responsive, user-friendly, and meaningful applications. I enjoy exploring new technologies, improving my development skills, and turning ideas into functional digital solutions.
 
 ---
 
-## 📌 Featured Projects  
+## 🛠️ Tech Stack & Skills
 
-🔹 **Fleur de Luxe (Flower Shop E-commerce)**
-A full-featured web application for managing online flower orders, supporting both customer purchases and seller management (PHP + MySQL)
+### 🎨 Frontend Development
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
+![Vue.js](https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
 
-🔹 **Personal Portfolio Website**
-A responsive and modern portfolio showcasing projects and skills, built using HTML, CSS, and JavaScript
+### ⚙️ Backend Development
+![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
+![Inertia.js](https://img.shields.io/badge/Inertia.js-9553E9?style=for-the-badge&logo=inertia&logoColor=white)
 
-🔹 **CineBook (Cinema Booking Platform)**
-A full-stack movie ticket booking system built with the MEVN stack (MongoDB, Express, Vue, Node.js), featuring a RESTful API, interactive seat selection, and real-time booking updates
+### 📱 Mobile & Application Development
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
 
-🔹 **LingkodHub (Digital Barangay Service Platform)**
-A full-stack web application designed to digitize barangay services, including document requests and appointment scheduling. Features a role-based system with an admin dashboard, resident portal, and real-time request tracking (Angular + Node.js + MongoDB)
+### 🗄️ Databases
+![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=Prisma&logoColor=white)
+
+### 🧰 Tools & Other Technologies
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 
 ---
 
-## 🌱 Currently Learning  
+## 🚀 Featured Projects
 
-- React Native – Learning to create mobile applications using modern component-based architectures  
-- Cloud Computing Basics – Understanding deployment, storage, and online services  
- 
+### 🧪 AffordaFlow — Diagnostic Appointment & Laboratory Management System
+
+**My Capstone Project**
+
+A secure web-based system developed for AffordaLabs Diagnostic Plus to streamline diagnostic appointments, patient records, laboratory workflows, QR-based check-ins, queue management, and result management.
+
+**Technologies:** Laravel, PHP, MySQL, JavaScript, Bootstrap.
+
+### 🚌 Routiva — Community-Powered Mobility Platform
+
+A mobility and transportation platform designed to help commuters in Angeles City discover routes, estimate fares, explore transportation options, and receive community-powered updates. Currently exploring AI-assisted commute planning, interactive 3D maps, and offline-friendly features.
+
+**Technologies:** React, TypeScript, Node.js, Express, PostgreSQL, PostGIS, Prisma.
+
+### 🩺 AgapayGo — Offline-First Emergency & Healthcare App
+
+An emergency and healthcare application designed to provide accessible first-aid information, emergency guides, preparedness resources, and essential assistance, even without an internet connection.
+
+**Technologies:** React, TypeScript, PWA, Tailwind CSS.
+
+### 🌸 Fleur de Luxe — Flower Shop E-commerce
+
+A web application for managing online flower orders, customer purchases, and seller operations.
+
+**Technologies:** PHP, MySQL, HTML, CSS, JavaScript.
+
+### 🎬 CineBook — Cinema Booking Platform
+
+A full-stack cinema booking application featuring movie listings, interactive seat selection, booking management, and a RESTful API.
+
+**Technologies:** MongoDB, Express.js, Vue.js, Node.js.
+
+### 🏘️ LingkodHub — Digital Barangay Service Platform
+
+A digital platform designed to streamline barangay services, including document requests, appointment scheduling, resident management, and real-time request tracking.
+
+**Technologies:** Angular, Node.js, Express.js, MongoDB.
 
 ---
 
-## 📫 Connect With Me  
+## 🌱 Currently Learning & Exploring
 
-- ✉️ Email: **cabralmarisher@gmail.com**  
-- 🔗 LinkedIn: [linkedin.com/in/marisher-cabral](https://www.linkedin.com/in/marisher-cabral)  
+- **C# Development** — Strengthening programming fundamentals and application development.
+- **Three.js & React Three Fiber** — Exploring interactive 3D web experiences.
+- **MapLibre & PostGIS** — Learning geospatial technologies and interactive mapping.
+- **Progressive Web Apps** — Building installable and offline-first applications.
+- **AI Integration** — Exploring AI-powered features and intelligent application workflows.
+- **Cloud Computing** — Improving my understanding of deployment, hosting, and cloud services.
 
 ---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=MarisherCabral&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="Marisher's GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MarisherCabral&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=MarisherCabral&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" />
+</p>
+
+---
+
+## 📫 Let's Connect!
+
+- 📧 **Email:** cabralmarisher@gmail.com
+- 💼 **LinkedIn:** [marisher-cabral](https://www.linkedin.com/in/marisher-cabral)
+- 💻 **GitHub:** [MarisherCabral](https://github.com/MarisherCabral)
+- 🌐 **Portfolio:** [Visit my portfolio](https://marishercabral.netlify.app)
+
+---
+
+✨ *Always learning, always building, and always looking for ways to grow.*
