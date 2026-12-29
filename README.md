@@ -54,6 +54,14 @@ A secure web-based system developed for AffordaLabs Diagnostic Plus to streamlin
 
 **Technologies:** Laravel, PHP, MySQL, JavaScript, Bootstrap.
 
+📄 ClariFlow — AI-Powered Document Intelligence Platform
+
+An AI-powered document intelligence platform that automates document classification, OCR, data extraction, and validation. It transforms invoices, receipts, and purchase orders into structured, searchable records through AI-assisted processing and human verification.
+
+Key Features: Document upload, OCR, AI extraction using Ollama, confidence-based validation, human review, duplicate detection, audit logs, reports, and CSV export.
+
+Technologies: Next.js, TypeScript, NestJS, PostgreSQL, Prisma, Python, FastAPI, PyMuPDF, Tesseract, Ollama.
+
 ### 🚌 Routiva — Community-Powered Mobility Platform
 
 A mobility and transportation platform designed to help commuters in Angeles City discover routes, estimate fares, explore transportation options, and receive community-powered updates. Currently exploring AI-assisted commute planning, interactive 3D maps, and offline-friendly features.
